@@ -193,15 +193,3 @@ This experiment successfully demonstrated the implementation and usage of variou
 - Graph and tree structures
 
 Understanding these fundamental data structures is essential for writing efficient, maintainable, and pythonic code. The choice of data structure can significantly impact both the performance and readability of the program.
-
----
-
-**Signature:**
-
-Student Name: ___________________
-
-Roll No: ___________________
-
-Date: ___________________
-
-Faculty Signature: ___________________

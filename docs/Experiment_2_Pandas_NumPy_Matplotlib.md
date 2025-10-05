@@ -272,15 +272,3 @@ This experiment successfully demonstrated the implementation and usage of three 
 - Choose appropriate data structures based on use case
 
 These libraries form the backbone of the Python data science ecosystem and are essential tools for any data scientist, analyst, or researcher. Mastery of these tools enables efficient data analysis, visualization, and insight generation from complex datasets.
-
----
-
-**Signature:**
-
-Student Name: ___________________
-
-Roll No: ___________________
-
-Date: ___________________
-
-Faculty Signature: ___________________

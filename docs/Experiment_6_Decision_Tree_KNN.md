@@ -576,15 +576,3 @@ Both Decision Tree and KNN classifiers are fundamental machine learning algorith
 - Problem domain
 
 Understanding these algorithms provides a strong foundation for exploring more advanced machine learning techniques like ensemble methods and deep learning.
-
----
-
-**Signature:**
-
-Student Name: ___________________
-
-Roll No: ___________________
-
-Date: ___________________
-
-Faculty Signature: ___________________

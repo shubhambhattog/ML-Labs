@@ -523,15 +523,3 @@ This experiment successfully implemented and evaluated both Linear Regression an
 7. **Advanced Algorithms:** Try Random Forest, XGBoost, Neural Networks
 
 Both Linear and Logistic Regression serve as fundamental algorithms in machine learning, providing interpretable results and serving as baselines for more complex models. Understanding these algorithms is essential for any data scientist or machine learning practitioner.
-
----
-
-**Signature:**
-
-Student Name: ___________________
-
-Roll No: ___________________
-
-Date: ___________________
-
-Faculty Signature: ___________________

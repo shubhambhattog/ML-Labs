@@ -378,15 +378,3 @@ Web scraping is a powerful tool but must be used responsibly. Always:
 - Handle personal data with care
 
 This experiment provides foundational knowledge for automated data collection from the web, an essential skill in data science, research, and business intelligence.
-
----
-
-**Signature:**
-
-Student Name: ___________________
-
-Roll No: ___________________
-
-Date: ___________________
-
-Faculty Signature: ___________________

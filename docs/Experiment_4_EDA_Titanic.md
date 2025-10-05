@@ -399,15 +399,3 @@ Based on this EDA, next steps could include:
 - Network analysis of family connections
 
 This exploratory analysis provides a solid foundation for understanding the Titanic dataset and demonstrates the critical importance of EDA in the data science workflow. The insights gained guide subsequent modeling decisions and help ensure robust, interpretable results.
-
----
-
-**Signature:**
-
-Student Name: ___________________
-
-Roll No: ___________________
-
-Date: ___________________
-
-Faculty Signature: ___________________
