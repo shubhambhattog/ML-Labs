@@ -1,0 +1,6 @@
+# Mount Google Drive
+from google.colab import drive
+drive.mount('/content/drive')
+
+# Load your dataset
+df = pd.read_csv('/content/drive/MyDrive/ML/Labs/Dataset/diabetes.csv')
